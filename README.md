@@ -16,9 +16,6 @@ Next.js 16 + Prisma + PostgreSQL. App de gestión interna (clientes, proveedores
 **[Sistema local de ventas e inventario (TP-DAO)](https://github.com/hernantorreslinares/tp-dao)**
 Python + Flet + SQLite. Arquitectura en capas (DAO/servicios/UI), flujo logístico completo (reposiciones, remitos, verificación), reportes exportables y 66 tests automatizados.
 
-**[EcoHarmony Park — Compra de entradas (TP6)](https://github.com/hernantorreslinares/tp-6)**
-Node/Express + React/Vite, desarrollado con TDD (Red-Green-Refactor).
-
 ## Contacto
 
 📫 torreslinareshernan@gmail.com
