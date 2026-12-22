@@ -2,8 +2,6 @@
 
 Estudiante avanzado de Ingeniería en Sistemas de Información (UTN FRC), enfocado en desarrollo web full-stack y diseño de bases de datos relacionales.
 
-Busco incorporarme a un equipo de desarrollo donde pueda aportar y seguir creciendo profesionalmente.
-
 ## Stack
 
 `Python` · `JavaScript` · `TypeScript` · `React` · `Next.js` · `Node.js` · `Express` · `PostgreSQL` · `SQLite` · `Prisma`
